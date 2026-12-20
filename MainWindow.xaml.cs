@@ -155,7 +155,7 @@ namespace Assistiant_robot
 
             if (int.TryParse(txtChargePercent.Text, out int percent))
             {
-                if (percent <= 0)
+                if (percent <= 2)
                 {
                     MessageBox.Show("Процент зарядки должен быть больше 0.", "Ошибка",
                         MessageBoxButton.OK, MessageBoxImage.Warning);
