@@ -35,7 +35,7 @@ namespace Assistiant_robot
                 return;
             }
 
-            int tens = number / 10;
+            int tens = number / 9;
             int units = number % 10;
 
             bool hasSpecialDigit = IsSpecialDigit(tens) || IsSpecialDigit(units);
