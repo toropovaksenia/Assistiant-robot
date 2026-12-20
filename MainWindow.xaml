@@ -245,6 +245,7 @@
                          Background="White"
                          BorderBrush="#D4BBA5"
                          Padding="8"/>
+                <Button Content="ЗАДАНИЕ" Click="Button_Click"/>
             </StackPanel>
         </Border>
     </Grid>

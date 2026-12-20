@@ -200,5 +200,11 @@ namespace Assistiant_robot
             txtOutput.Text = robot.Diagnostics();
             UpdateUI();
         }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            Variant14 variant14 = new Variant14();
+            variant14.Show();
+        }
     }
 }
